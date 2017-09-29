@@ -34,6 +34,6 @@ Zugriff und restliche Konfiguration über die WebOberfläche http://ip:8182/
 
 ## Installation auf RaspberryMatic:
 
-1. Dieses [CCU Addon](https://github.com/thkl/Homematic-Virtual-Interface/blob/master/raspberrymatic_installer/hvl-raspb-0.0.3.tar.gz) auf der RaspberryMatic über Zusatzsoftware installieren.
+1. Dieses [CCU Addon](https://github.com/thkl/Homematic-Virtual-Interface/tree/master/raspberrymatic_installer) auf der RaspberryMatic über Zusatzsoftware installieren.
 
 2. RaspberryMatic startet neu und installiert alle notwendigen Komponenten. Achtung ! Nach dem ersten Neustart läuft die Installation ca 5min. Die RaspberryMaticCCU ist in der Zeit nicht erreichbar.
