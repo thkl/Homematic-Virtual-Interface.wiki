@@ -11,4 +11,4 @@
 * **confirmMessages(messages)** Bestätigt alle Systemmeldungen aus dem Array messages.
 * **httpCall(method,url,parameters).then(function (result,error){}** Erzeugt einen HTTP Aufruf ParameterSyntax {key:value,key2:value2})
 
-* **linkLightSwitch(source,target,options,callback)** Verlinkt einen Sender und einen Empfänger als Lichtschalter. Source und Target können beliebige Datenpunkt des HVL System sein. Die Parameter Options und Callback sind optional.
+* **linkLightSwitch(source,target,options,callback)** Verlinkt einen Sender und einen Empfänger als Lichtschalter. Source und Target können beliebige Datenpunkt des HVL System sein. Die Parameter Options und Callback sind optional. [Mehr](https://github.com/thkl/Homematic-Virtual-Interface/wiki/linkLightSwitch)
