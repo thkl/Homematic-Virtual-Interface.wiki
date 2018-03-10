@@ -1,1 +1,3 @@
-*placeholder*
+Erstelle ein neues Gerät über die HVL WebConsole. Du musst das MQTT Topic, welches das Gerät benutzt und den Typ angeben. Anschließend erscheint das Gerät im CCU Posteingang.
+
+Hinweis zum SonoffTouch. Wenn der Button einzeln ausgewertet werden soll muss einmalig das MQTT Topic festgelegt werden welches beim Touch auf den Button versendet wird. Das geht via Publish von cmnd/%name%/ButtonTopic %name%_Button . Wobei %name% das Topic des Touchdevices ist.
