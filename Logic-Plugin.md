@@ -1,0 +1,2 @@
+* [Functions (en)](https://github.com/thkl/Homematic-Virtual-Interface/wiki/Logic-Plugin-Funktionen-(en))
+* [Funktionen (de)](https://github.com/thkl/Homematic-Virtual-Interface/wiki/Logic-Plugin-Functions-(de))
